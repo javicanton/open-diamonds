@@ -2,7 +2,7 @@
 
 Directorio interactivo de **4.533 revistas científicas** con política de acceso abierto diamante (sin coste para autores ni lectores).
 
-🔗 **[Ver directorio en vivo](https://TU-USUARIO.github.io/opendiamonds/)**
+🔗 **[Ver directorio en vivo](https://javicanton.github.io/opendiamonds/)**
 
 ## Características
 
@@ -23,13 +23,6 @@ El dataset incluye 4.533 revistas con los siguientes campos:
 - Cuartil en JCR, SJR y Dialnet
 - Sello FECYT
 - Áreas temáticas
-
-## Publicar en GitHub Pages
-
-1. Crea un repositorio en GitHub (p.ej. `opendiamonds`)
-2. Sube los dos archivos: `index.html` y `data.json`
-3. Ve a **Settings → Pages → Source: Deploy from a branch → main / root**
-4. En unos minutos estará disponible en `https://TU-USUARIO.github.io/opendiamonds/`
 
 ## Archivos
 
